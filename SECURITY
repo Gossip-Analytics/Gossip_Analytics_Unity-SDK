@@ -8,7 +8,7 @@ Only the latest release of the Gossip Analytics SDK receives security updates.
 
 To report a security vulnerability, use GitHub private vulnerability reporting:
 
-https://github.com/GossipAnalyticsXR/Gossip_Analytics_Unity_CoreSDK/security/advisories/new
+https://github.com/Gossip-Analytics/Gossip_Analytics_Unity-SDK/security/advisories/new
 
 Do not open a public issue for security vulnerabilities.
 

@@ -12,9 +12,9 @@
     }
   ],
   "unity": "2022.3",
-  "documentationUrl": "https://github.com/GossipAnalyticsXR/Gossip_Analytics_Unity-SDK#readme",
-  "changelogUrl": "https://github.com/GossipAnalyticsXR/Gossip_Analytics_Unity-SDK/blob/main/CHANGELOG",
-  "licensesUrl": "https://github.com/GossipAnalyticsXR/Gossip_Analytics_Unity-SDK/blob/main/LICENSE.md",
+  "documentationUrl": "https://sdk.gossipanalytics.com#readme",
+  "changelogUrl": "https://sdk.gossipanalytics.com/blob/main/CHANGELOG",
+  "licensesUrl": "https://sdk.gossipanalytics.com/blob/main/LICENSE.md",
   "keywords": [
     "gossip analytics",
     "immersive analytics",

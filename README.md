@@ -62,7 +62,7 @@ A live dashboard at [app.gossipanalytics.com](https://app.gossipanalytics.com) w
 ## Install (≈6 steps)
 
 1. Add the package. Unity → Window ▸ Package Manager ▸ + ▸ Add package from git URL… and paste:
-   https://github.com/GossipAnalyticsXR/Gossip_Analytics_Unity-SDK.git
+   https://github.com/Gossip-Analytics/Gossip_Analytics_Unity-SDK.git
 
 2. Install dependencies. On first load the SDK detects what’s missing and offers to install it —
    click Install. (Install an XR provider manually if prompted.)
