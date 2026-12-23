@@ -1,3 +1,24 @@
+## [2.0.87] - 2026-12
+
+### Changed
+- **Las URLs del paquete apuntan a la organizacion.** Los repos pasaron de la
+  cuenta personal `GossipAnalyticsXR` a la organizacion `Gossip-Analytics`. La URL
+  de instalacion que publica el README es ahora
+  `https://github.com/Gossip-Analytics/Gossip_Analytics_Unity-SDK.git`. Medido el
+  23-dic-2026 con una instalacion real en Unity: UPM sigue los redirects de GitHub,
+  asi que un proyecto que ya tenga la URL vieja sigue resolviendo; la que se
+  publica de aqui en adelante es la nueva.
+- **El aviso privado de vulnerabilidad apunta al repo publico.** `SECURITY` enviaba
+  a `security/advisories/new` del CoreSDK, que es privado: quien integra el SDK no
+  tiene acceso y recibia un 404. Ahora va al repo publico, el unico de los dos que
+  alguien de fuera puede abrir.
+
+### Added
+- **El espejo publico recibe el tag y publica su release.** Hasta ahora el sync
+  empujaba commits pero nunca tags, asi que el repo publico anunciaba la 2.0.0
+  mientras la version real iba por la 2.0.86. Desde este tag, cada version crea su
+  tag en el espejo y publica su release con las notas de esta misma seccion.
+
 ## [2.0.86] - 2026-12
 
 ### Added
