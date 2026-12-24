@@ -1,127 +1,72 @@
-**Gossip SDK – Immersive Analytics Toolkit for Unity - Asset Store**
+# Usage License — Gossip Analytics SDK (v1.0)
 
+Last updated: 2026
+Owner: Gossip Analytics
 
+## 1. Ownership
 
-Product Name
+The Gossip Analytics SDK is the exclusive intellectual property of Gossip Analytics.
+All code, structure, and functionality of the SDK are protected by copyright laws.
 
-gossip analytics SDK – Immersive Analytics Toolkit for Unity
+This license does not transfer ownership of the SDK or any of its components.
 
+## 2. License Grant
 
+Gossip Analytics grants a limited, non-exclusive, non-transferable, and revocable license to:
 
-Short Description
+- Integrate the SDK into applications developed with Unity.
+- Collect and send data to the Gossip Analytics platform.
+- Use the SDK solely for development, testing, and operation of projects authorized by Gossip Analytics.
 
-SDK for immersive analytics in XR, VR, AR and 2D/3D games. Track user paths, gaze, and object views with unique heatmaps. Powered by AI insights and environment switching for clean data. Fast integration. No per-user fees.
+## 3. Usage Requirements
 
+Use of the SDK requires:
 
+- An active account with Gossip Analytics.
+- A valid subscription.
+- A valid API key provided by Gossip Analytics.
 
-Support Links
+Without a valid API key, the SDK will not send data to the platform.
 
-Website: https://gossipanalytics.com
+## 4. Restrictions
 
-Email: support@gossipanalytics.com
+The following actions are expressly prohibited:
 
+- Redistributing, selling, sublicensing, or publishing the SDK, in whole or in part.
+- Using the SDK outside projects authorized by Gossip Analytics.
+- Attempting to decompile, reverse engineer, or extract internal logic from the SDK.
+- Using the SDK to replicate, compete with, or create derivative products of Gossip Analytics.
 
-Keywords (SEO)
+## 5. Relationship with the Unity Asset Store
 
-XR analytics, VR, AR, Unity SDK, immersive analytics, heatmaps, user behavior, eye tracking, non-intrusive, game analytics, 3D games, gaze tracking, AI insights, user journey, testing environments, clean data, beta tools, production, data visualization, training apps, Gossip Analytics
+When the SDK is distributed through the Unity Asset Store, it will be provided solely as an
+integration client.
+The SDK does not include the Gossip Analytics platform, services, algorithms, AI models, or dashboard.
+Use of the service is subject to Gossip Analytics’ terms and conditions, regardless of how the SDK
+is distributed.
 
+## 6. Termination
 
+Gossip Analytics may revoke this license in the event of:
 
-Full Description
+- Misuse of the SDK.
+- Violation of this license.
+- Lack of an active subscription.
 
-gossip analytics SDK – Immersive Analytics Toolkit for Unity
+Upon termination, use of the SDK must immediately cease.
 
+## 7. Limitation of Liability
 
+The SDK is provided “as is”, without any express or implied warranties.
+Gossip Analytics shall not be liable for damages arising from use of the SDK outside its
+authorized purposes.
 
-Understand how your users truly behave inside immersive environments. gossip analytics SDK gives you advanced, visual, and AI-powered analytics for XR, VR, AR and 2D/3D games.
+## 8. Governing Law
 
+This license shall be governed by the applicable laws of the country in which Gossip Analytics
+has its legal headquarters.
 
+## 9. Contact
 
-Key Features
-
-\- Unique Heatmaps
-
-&nbsp; Track user movement paths, gaze points, and object views with three proprietary heatmaps designed for immersive experiences.
-
-\- AI-Powered Insights
-
-&nbsp; Don’t just collect data—interpret it. Gossip’s backend turns behavioral data into clear, actionable insights for better decision-making.
-
-\- Environment Modes
-
-&nbsp; Switch between Development, Beta and Production to keep your data clean and avoid mixing test sessions with real usage.
-
-\- Privacy \& Security Built-in
-
-&nbsp; All events are handled securely, with full support for GDPR practices and no tracking per user or session limit.
-
-\- Fast \& Frictionless Integration
-
-&nbsp; Built for Unity in C#, the SDK installs in minutes. Use token-based app registration and start seeing results right away.
-
-\- No Hidden Costs
-
-&nbsp; Gossip analytics does not charge per user or per session. Flat and transparent pricing so you can scale freely.
-
-
-
-Use Cases
-
-\- VR training \& simulation
-
-\- AR onboarding and tutorials
-
-\- 3D/2D game analytics
-
-\- Educational XR platforms
-
-\- Product demos and virtual stores
-
-\- User testing in immersive prototypes
-
-
-
-Who is it for?
-
-\- Product Managers and UX Designers: Understand user journeys, friction points and drop-offs.
-
-\- Tech Leads and CTOs: Integrate analytics securely without compromising performance.
-
-\- Insight \& Strategy Teams: Validate business hypotheses and optimize engagement.
-
-
-
-Why Choose gossip analytics?
-
-Unlike traditional analytics, gossip analytics was born for immersive experiences. Our AI-enhanced engine, visual insights and flexible environments set us apart from tools like Cognitive3D or InformXR.
-
-
-
-“From headset to insight — Gossip captures what really happens inside your app.”
-
-
-
-Technical Details
-
-\- Unity 2021.3+ compatible
-
-\- Supports Oculus Quest, HTC Vive and Android-based XR devices
-
-\- Written in C#
-
-\- AWS-hosted backend
-
-\- Lightweight footprint, non-intrusive
-
-\- Full documentation and support included
-
-
-
-
-
-
-
-Website: https://gossipanalytics.com
-
-Support: support@gossipanalytics.com
-
+For questions regarding this license or use of the SDK:
+contact@gossipanalytics.com
